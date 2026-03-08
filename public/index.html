@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MyBusFare — Digital Bus Ticketing Infrastructure</title>
+  <meta name="description" content="MyBusFare is a fully digital bus ticketing platform for operators, associations, drivers and passengers, built for Cloudflare and Paystack." />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="stylesheet" href="/assets/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="/" class="brand">
+        <div class="brand-mark">MB</div>
+        <div>
+          MyBusFare
+          <small>Cloudflare + Paystack review environment</small>
+        </div>
+      </a>
+      <nav class="nav">
+        <a href="#overview">Overview</a>
+        <a href="/results.html">Passenger flow</a>
+        <a href="/kyc.html">KYC</a>
+        <a href="/review-access.html">Review access</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="glass hero-card">
+          <span class="badge">Premium review site</span>
+          <h1>Digital ticketing for modern bus networks.</h1>
+          <p>
+            MyBusFare is a fully digital web and PWA platform for passengers, operators, associations, drivers and administrators.
+            It supports card and cash reservations, one-time 7-character ticket codes, strict role isolation and transparent platform fees.
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="/review-access.html">Open review access</a>
+            <a class="btn secondary" href="/kyc.html">See KYC and compliance flow</a>
+          </div>
+          <div class="stat-row">
+            <div class="glass stat"><strong>7-char</strong><span>single-use ticket validation</span></div>
+            <div class="glass stat"><strong>PWA-ready</strong><span>installable on phones and desktops</span></div>
+            <div class="glass stat"><strong>Role-isolated</strong><span>every user sees only what they should</span></div>
+          </div>
+        </div>
+        <div class="glass search-card">
+          <div class="section-head">
+            <div>
+              <h2>Passenger booking preview</h2>
+              <p>Search, book, pay or reserve cash, then receive a one-time digital ticket.</p>
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="field"><label>From</label><input value="Johannesburg" /></div>
+            <div class="field"><label>To</label><input value="Pretoria" /></div>
+            <div class="field"><label>Departure date</label><input value="2026-03-14" /></div>
+            <div class="field"><label>Passengers</label><input value="1" /></div>
+          </div>
+          <div class="actions" style="margin-top:16px">
+            <a class="btn" href="/results.html">View passenger journey</a>
+            <a class="btn secondary" href="/ticket-retrieve.html">Retrieve ticket</a>
+          </div>
+          <div class="notice" style="margin-top:16px">
+            No SMS or email dependency is required for the product experience. Tickets are issued digitally and can be retrieved from the platform using booking details.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="overview">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>How the system works</h2>
+            <p>Built for real transport operations, not just a checkout page.</p>
+          </div>
+        </div>
+        <div class="grid-4">
+          <article class="glass card"><h3>Passengers</h3><p>Search routes, choose card or cash, receive a digital ticket and present a 7-character code to the driver.</p></article>
+          <article class="glass card"><h3>Operators</h3><p>Register buses, upload fleet and compliance documents, create trips, add drivers and manage bookings.</p></article>
+          <article class="glass card"><h3>Associations</h3><p>Invite operators, monitor threshold progress and earn only from the operators linked to their network once activated.</p></article>
+          <article class="glass card"><h3>Drivers</h3><p>Log in to a streamlined validation view and confirm valid, used, invalid or cash-reserved tickets in seconds.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <div class="glass panel">
+          <div class="section-head"><div><h2>Review credentials</h2><p>These accounts are provided so payment reviewers can test each role quickly.</p></div></div>
+          <div class="grid-2 small">
+            <div class="review-box"><strong>Admin</strong><br>admin@mybusfare.app<br>Admin@2026</div>
+            <div class="review-box"><strong>Operator</strong><br>operator@citylink.co.za<br>Operator@2026</div>
+            <div class="review-box"><strong>Association</strong><br>association@transportunion.africa<br>Association@2026</div>
+            <div class="review-box"><strong>Driver</strong><br>driver@citylink.co.za<br>Driver@2026</div>
+          </div>
+          <div class="actions" style="margin-top:16px"><a class="btn" href="/review-access.html">Go to login centre</a></div>
+        </div>
+        <div class="glass panel">
+          <div class="section-head"><div><h2>Branding slots</h2><p>Your production deployment can drop in your final brand assets without touching the app structure.</p></div></div>
+          <div class="logo-slot">
+            Site logo slot and PWA icon slot are left open in <code>public/branding/</code> for your final assets.
+          </div>
+          <p class="muted" style="margin-top:14px">This review build intentionally avoids fake logos so the design remains clean while leaving room for your live branding.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">MyBusFare review environment for Paystack live key assessment.</div>
+  </footer>
+  <script src="/assets/app.js"></script>
+</body>
+</html>

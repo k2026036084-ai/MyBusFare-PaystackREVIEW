@@ -1,0 +1,9 @@
+{
+  "name": "MyBusFare Review Environment",
+  "short_name": "MyBusFare",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#eef7ff",
+  "theme_color": "#4da7ff",
+  "description": "Premium review environment for the MyBusFare digital bus ticketing system."
+}

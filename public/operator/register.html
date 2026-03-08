@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Operator Registration • MyBusFare</title>
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta name="theme-color" content="#74c6ff" />
+  <link rel="stylesheet" href="/assets/styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <div class="topbar">
+      <a href="/" class="brand">
+        <div data-brand-logo></div>
+        <div>
+          <div class="brand-name" data-brand-name>MyBusFare</div>
+          <div class="brand-tag" data-brand-tag>Digital bus ticketing</div>
+        </div>
+      </a>
+      <div class="nav">
+<a class="pill" href="/operator/dashboard.html">Dashboard</a>
+<a class="pill" href="/operator/buses.html">Buses</a>
+<a class="pill" href="/operator/drivers.html">Drivers</a>
+<a class="pill" href="/operator/trips.html">Trips</a>
+<a class="pill" href="/operator/branding.html">Branding</a>
+</div>
+    </div>
+
+<div class="panel content-panel stack">
+  <h1 class="heading-lg">Operator registration</h1>
+  <p class="copy">Operators are reviewed before going live. Association-linked operators remain isolated to their own tenant environment.</p>
+  <div class="grid-2">
+    <div><label>Business name</label><input /></div>
+    <div><label>Business email</label><input type="email" /></div>
+    <div><label>Association invite code</label><input /></div>
+    <div><label>Transport permit reference</label><input /></div>
+  </div>
+  <div class="file-slot">Upload operator registration, transport documents and payout details in this area once backend upload wiring is complete.</div>
+  <button onclick="location.href='/operator/pending.html'">Submit registration</button>
+</div>
+
+    <div style="margin-top:28px" class="footer-note">© <span data-year></span> <span data-brand-name>MyBusFare</span></div>
+  </div>
+  <script src="/assets/app.js"></script>
+
+</body>
+</html>

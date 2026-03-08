@@ -1,0 +1,24 @@
+name = "mybusfare"
+main = "src/worker.js"
+compatibility_date = "2026-03-08"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "mybusfare-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+[[r2_buckets]]
+binding = "FILES"
+bucket_name = "mybusfare-files"
+
+[vars]
+APP_NAME = "MyBusFare"
+PAYSTACK_PUBLIC_KEY = ""
+PAYSTACK_SECRET_KEY = ""
+PAYSTACK_WEBHOOK_SECRET = ""
+ADMIN_BOOTSTRAP_KEY = ""

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Association Registration • MyBusFare</title>
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta name="theme-color" content="#74c6ff" />
+  <link rel="stylesheet" href="/assets/styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <div class="topbar">
+      <a href="/" class="brand">
+        <div data-brand-logo></div>
+        <div>
+          <div class="brand-name" data-brand-name>MyBusFare</div>
+          <div class="brand-tag" data-brand-tag>Digital bus ticketing</div>
+        </div>
+      </a>
+      <div class="nav"><a class="pill" href="/assoc/login.html">Association</a><a class="pill" href="/assoc/dashboard.html">Dashboard</a></div>
+    </div>
+
+<div class="panel content-panel stack">
+  <h1 class="heading-lg">Association registration</h1>
+  <p class="copy">Associations declare their operator count at registration. Earnings unlock only after 30% of that declared number is registered and approved.</p>
+  <div class="grid-2">
+    <div><label>Association name</label><input /></div>
+    <div><label>Association email</label><input type="email" /></div>
+    <div><label>Declared operator count</label><input type="number" /></div>
+    <div><label>Representative name</label><input /></div>
+  </div>
+  <div class="file-slot">Association documents upload area</div>
+  <button onclick="location.href='/assoc/pending.html'">Submit registration</button>
+</div>
+
+    <div style="margin-top:28px" class="footer-note">© <span data-year></span> <span data-brand-name>MyBusFare</span></div>
+  </div>
+  <script src="/assets/app.js"></script>
+
+</body>
+</html>
